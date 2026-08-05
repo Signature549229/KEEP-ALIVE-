@@ -1,0 +1,22 @@
+{
+  "crons": [
+    {
+      "path": "/api/ping",
+      "schedule": "*/5 * * * *"
+    }
+  ],
+  "functions": {
+    "api/ping.js": {
+      "memory": 128,
+      "maxDuration": 15
+    },
+    "api/telegram.js": {
+      "memory": 128,
+      "maxDuration": 10
+    },
+    "api/set-webhook.js": {
+      "memory": 128,
+      "maxDuration": 10
+    }
+  }
+}

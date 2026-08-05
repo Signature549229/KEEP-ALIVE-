@@ -1,0 +1,13 @@
+{
+  "name": "replit-keepalive-telegram",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Vercel Cron keep-alive with Telegram webhook ON/OFF controls.",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.0.0"
+  }
+}
